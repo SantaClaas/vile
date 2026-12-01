@@ -19,8 +19,8 @@
     "@oxlint/plugins": "1.93.0",
     "@types/node": "26.6.6",
     "knip": "6.44.2",
-    "oxfmt": "0.78.0",
-    "oxlint": "1.93.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "tsrs": "0.24.0-ts7.1.0-beta",
     "vitest": "5.1.0"
   },
